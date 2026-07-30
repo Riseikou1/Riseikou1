@@ -353,11 +353,10 @@ flowchart TD
 |---|---|
 | **University** | Kookmin University, Seoul |
 | **Degree** | Bachelor's in Software Engineering |
-| **Relevant study** | Data structures, algorithms, databases, OOP, statistics, numerical analysis, web development, logic circuits, AI and ML |
+| **Relevant study** | Data structures, algorithms, databases, OOP, statistics, numerical analysis, data science, AI and ML |
 | **Mongolian** | Native |
 | **Korean** | Advanced, TOPIK Level 5 |
 | **English** | Upper-intermediate |
-| **Russian** | Working proficiency |
 
 ---
 
