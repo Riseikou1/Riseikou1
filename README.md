@@ -46,8 +46,8 @@ My work spans **pretraining, fine-tuning, distributed GPU training, quantization
 <summary><strong>More experiments & foundations</strong></summary>
 <br>
 
-- **[GPT-style models](https://github.com/Riseikou1/GGPPTT)** — attention, transformer blocks, and autoregressive training.
-- **[Computer vision](https://github.com/Riseikou1/computer_vision)** — tracking, classification, transfer learning, and vision transformers.
+- **[GPT-style models](https://github.com/Riseikou1/minbpe)** — attention, transformer blocks, and autoregressive training.
+- **[Computer vision](https://github.com/Riseikou1/Hand_Tracking_Canvas)** — tracking, classification, transfer learning, and vision transformers.
 - **[Machine learning](https://github.com/Riseikou1/Machine_Learning)** — classical methods, deep learning, and model evaluation.
 - **[Problem solving](https://github.com/Riseikou1/neetcode-submissions)** — data structures and algorithms.
 - **[Portfolio source](https://github.com/Riseikou1/portfolio)** — the code behind my personal site.
@@ -58,6 +58,6 @@ My work spans **pretraining, fine-tuning, distributed GPU training, quantization
 
 Open to **AI/ML internships, research opportunities, and thoughtful technical collaborations**.
 
-**[temka4705@gmail.com](mailto:temka4705@gmail.com)** &nbsp; · &nbsp; **[LinkedIn](https://www.linkedin.com/in/temuujin-gerelt-och-69b455334/)** &nbsp; · &nbsp; **[Portfolio](https://temuujn.tech/)**
+**[temka4705@gmail.com](mailto:temka4705@gmail.com)** &nbsp; · &nbsp; **[LinkedIn](https://www.linkedin.com/in/temuujin-gerelt-och)** &nbsp; · &nbsp; **[Portfolio](https://temuujn.tech/)**
 
-<sub>Seoul, South Korea · Mongolian / Korean (TOPIK 5) / English</sub>
+<sub>Seoul, South Korea · Mongolian / Korean / English</sub>
