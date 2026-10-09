@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="190" viewBox="0 0 960 190" role="img" aria-labelledby="title desc">
+<title id="title">Research GAP</title><desc id="desc">Find the evidence. Question the gap.</desc>
+<defs><linearGradient id="bg" x2="1"><stop stop-color="#101c27"/><stop offset="1" stop-color="#111623"/></linearGradient></defs>
+<rect x=".5" y=".5" width="959" height="189" rx="12" fill="url(#bg)" stroke="#2b3949"/>
+<path d="M1 35V155" stroke="#68e0c1" stroke-width="3"/>
+<text x="32" y="39" font-family="Arial, sans-serif" font-size="12" letter-spacing="2" fill="#68e0c1">01 / RESEARCH DISCOVERY</text>
+<text x="30" y="96" font-family="Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="-1" fill="#f1f5f9">Research GAP</text>
+<text x="32" y="132" font-family="Arial, sans-serif" font-size="21" fill="#aebdce">Find the evidence. Question the gap.</text>
+<text x="32" y="168" font-family="Arial, sans-serif" font-size="12" letter-spacing="1.5" fill="#68e0c1">EXPLORE PROJECT</text>
+<path d="M176 163H190M184 157L190 163L184 169" fill="none" stroke="#68e0c1" stroke-width="1.5"/>
+<g fill="none" stroke="#68e0c1"><path d="M716 54L775 92L841 49M775 92L830 143M775 92L716 145M841 49L870 101L830 143" stroke-opacity=".35"/><circle cx="775" cy="92" r="35" stroke-opacity=".25"/><circle cx="775" cy="92" r="22" stroke-opacity=".6"/><circle cx="716" cy="54" r="6"/><circle cx="841" cy="49" r="6"/><circle cx="870" cy="101" r="6"/><circle cx="830" cy="143" r="6"/><circle cx="716" cy="145" r="6"/></g><circle cx="775" cy="92" r="5" fill="#68e0c1"/>
+<path d="M909 39H926V56M926 39L908 57" fill="none" stroke="#68e0c1" stroke-width="2"/>
+</svg>

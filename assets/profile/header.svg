@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="340" viewBox="0 0 960 340" role="img" aria-labelledby="title desc">
+<title id="title">Temuujin Gerelt-Och</title><desc id="desc">Building AI, from the model to the product. Software Engineering, Kookmin University, Seoul.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101d29"/><stop offset="1" stop-color="#0b111a"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#3de0be" stop-opacity=".13"/><stop offset="1" stop-color="#3de0be" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#b4cadb" stroke-opacity=".05"/></pattern>
+</defs>
+<rect width="960" height="340" rx="16" fill="url(#bg)"/>
+<rect x="600" width="360" height="340" fill="url(#grid)"/>
+<circle cx="801" cy="170" r="210" fill="url(#glow)"/>
+<rect x="1" y="1" width="958" height="338" rx="15" fill="none" stroke="#263744"/>
+<path d="M42 44H72" stroke="#68e0c1" stroke-width="3"/>
+<text x="87" y="49" font-family="Arial, sans-serif" font-size="13" letter-spacing="2.5" fill="#89a4b6">AI / MACHINE LEARNING</text>
+<text x="40" y="127" font-family="Arial, sans-serif" font-size="57" font-weight="700" letter-spacing="-2.3" fill="#f1f5f9">Temuujin Gerelt-Och</text>
+<text x="43" y="184" font-family="Arial, sans-serif" font-size="30" fill="#d8e2ea">Building AI,</text>
+<text x="43" y="224" font-family="Arial, sans-serif" font-size="30" fill="#68e0c1">from the model to the product.</text>
+<path d="M43 263H580" stroke="#283845"/>
+<text x="43" y="298" font-family="Arial, sans-serif" font-size="15" fill="#9eb2c2">SOFTWARE ENGINEERING</text>
+<text x="276" y="298" font-family="Arial, sans-serif" font-size="15" fill="#758f9f">KOOKMIN UNIVERSITY · SEOUL</text>
+<g fill="none" stroke="#68e0c1">
+ <circle cx="796" cy="173" r="107" stroke-opacity=".13"/>
+ <circle cx="796" cy="173" r="82" stroke-opacity=".24"/>
+ <path d="M735 137L796 102L857 137V209L796 244L735 209Z" stroke-opacity=".8"/>
+ <path d="M735 137L796 173L857 137M796 173V244M796 102V173M735 209L796 173L857 209" stroke-opacity=".4"/>
+ <path d="M689 173H714M878 173H903M796 66V85M796 261V280" stroke-opacity=".5"/>
+</g>
+<g fill="#68e0c1"><circle cx="796" cy="173" r="5"/><circle cx="735" cy="137" r="3"/><circle cx="857" cy="209" r="3"/><circle cx="796" cy="102" r="3"/></g>
+</svg>
