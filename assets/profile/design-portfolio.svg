@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 138" width="960" height="138" role="img" aria-labelledby="title desc">
+  <title id="title">Portfolio Design Concept</title>
+  <desc id="desc">Overlapping browser windows with a mountain landscape.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="960" height="138" rx="16"/></clipPath>
+    <linearGradient id="sky">
+      <stop stop-color="#101924"/>
+      <stop offset=".46" stop-color="#251f2e"/>
+      <stop offset="1" stop-color="#4c3037"/>
+    </linearGradient>
+    <linearGradient id="paper" x2=".8" y2="1">
+      <stop stop-color="#ffc69c" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#ffc69c" stop-opacity=".03"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="138" fill="url(#sky)"/>
+    <text x="38" y="46" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" letter-spacing="2" fill="#ffc69c">03 &#160;/&#160; INTERFACE DESIGN</text>
+    <text x="36" y="104" textLength="494" lengthAdjust="spacingAndGlyphs" font-family="'Times New Roman', 'Liberation Serif', Times, serif" font-size="51" font-weight="400" letter-spacing="-1.1" fill="#fff9ef">Portfolio Design Concept</text>
+    <g stroke="#ffc69c" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="600" y="20" width="181" height="118" rx="7" fill="url(#paper)" opacity=".45"/>
+      <path d="M600 40H781M616 59H696M616 71H668M616 100H643" opacity=".52"/>
+      <rect x="687" y="34" width="198" height="122" rx="7" fill="#352633"/>
+      <path d="M687 54H885M699 44H700M707 44H708M715 44H716"/>
+      <circle cx="809" cy="90" r="21" fill="#ffd3a5" stroke="none"/>
+      <path d="M687 120L729 102L740 104L772 83L798 102L833 92L862 107L885 91V148H687Z" fill="#a76c61" stroke="none"/>
+      <path d="M687 104L721 113L754 101L789 120L826 106L854 112L885 91V148H687Z" fill="#754952" stroke="none"/>
+      <path d="M687 126L725 122L743 127L770 121L810 126L846 114L865 118L885 110V148H687Z" fill="#392936" stroke="none"/>
+      <path d="M687 90V140M885 90V140"/>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="959" height="137" rx="15.5" fill="none" stroke="#d8e8fa" stroke-opacity=".14"/>
+</svg>

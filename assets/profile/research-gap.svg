@@ -1,13 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="190" viewBox="0 0 960 190" role="img" aria-labelledby="title desc">
-<title id="title">Research GAP</title><desc id="desc">Find the evidence. Question the gap.</desc>
-<defs><linearGradient id="bg" x2="1"><stop stop-color="#101c27"/><stop offset="1" stop-color="#111623"/></linearGradient></defs>
-<rect x=".5" y=".5" width="959" height="189" rx="12" fill="url(#bg)" stroke="#2b3949"/>
-<path d="M1 35V155" stroke="#68e0c1" stroke-width="3"/>
-<text x="32" y="39" font-family="Arial, sans-serif" font-size="12" letter-spacing="2" fill="#68e0c1">01 / RESEARCH DISCOVERY</text>
-<text x="30" y="96" font-family="Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="-1" fill="#f1f5f9">Research GAP</text>
-<text x="32" y="132" font-family="Arial, sans-serif" font-size="21" fill="#aebdce">Find the evidence. Question the gap.</text>
-<text x="32" y="168" font-family="Arial, sans-serif" font-size="12" letter-spacing="1.5" fill="#68e0c1">EXPLORE PROJECT</text>
-<path d="M176 163H190M184 157L190 163L184 169" fill="none" stroke="#68e0c1" stroke-width="1.5"/>
-<g fill="none" stroke="#68e0c1"><path d="M716 54L775 92L841 49M775 92L830 143M775 92L716 145M841 49L870 101L830 143" stroke-opacity=".35"/><circle cx="775" cy="92" r="35" stroke-opacity=".25"/><circle cx="775" cy="92" r="22" stroke-opacity=".6"/><circle cx="716" cy="54" r="6"/><circle cx="841" cy="49" r="6"/><circle cx="870" cy="101" r="6"/><circle cx="830" cy="143" r="6"/><circle cx="716" cy="145" r="6"/></g><circle cx="775" cy="92" r="5" fill="#68e0c1"/>
-<path d="M909 39H926V56M926 39L908 57" fill="none" stroke="#68e0c1" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 138" width="960" height="138" role="img" aria-labelledby="title desc">
+  <title id="title">Research GAP</title>
+  <desc id="desc">A highlighted paper in a network of citations.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="960" height="138" rx="16"/></clipPath>
+    <linearGradient id="sky">
+      <stop stop-color="#101924"/>
+      <stop offset=".46" stop-color="#11232d"/>
+      <stop offset="1" stop-color="#194147"/>
+    </linearGradient>
+    <linearGradient id="paper" x2=".8" y2="1">
+      <stop stop-color="#88e5cd" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#88e5cd" stop-opacity=".03"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="138" fill="url(#sky)"/>
+    <text x="38" y="46" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600" letter-spacing="2" fill="#88e5cd">01 &#160;/&#160; LITERATURE SEARCH</text>
+    <text x="36" y="104" font-family="'Times New Roman', 'Liberation Serif', Times, serif" font-size="55" font-weight="400" letter-spacing="-1.1" fill="#fff9ef">Research GAP</text>
+    <g stroke="#88e5cd" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path opacity=".29" stroke-width="1.2" d="M575 102L556 32M614 67L556 32M614 67L575 102M638 17L556 32M638 17L614 67M667 124L575 102M667 124L614 67M693 58L614 67M693 58L638 17M693 58L667 124M742 25L693 58M779 78L693 58M779 78L742 25M736 108L667 124M736 108L693 58M736 108L742 25M736 108L779 78M826 133L779 78M826 133L736 108M849 37L779 78M849 37L826 133M885 92L826 133M885 92L849 37M928 16L849 37M928 16L885 92M957 85L885 92M957 85L928 16M985 40L928 16M985 40L957 85M714 -24L638 17M714 -24L693 58M714 -24L742 25M800 -15L742 25M800 -15L779 78M800 -15L849 37M800 -15L714 -24M888 164L826 133M888 164L885 92M592 158L575 102M592 158L614 67M592 158L667 124M520 76L556 32M520 76L575 102M520 76L614 67"/>
+      <path d="M614 67L693 58 742 25 779 78 849 37 885 92 957 85M693 58L736 108 779 78" opacity=".86"/>
+      <circle cx="556" cy="32" r="3" fill="#193740"/>
+      <circle cx="575" cy="102" r="4" fill="#193740"/>
+      <circle cx="614" cy="67" r="5" fill="#88e5cd"/>
+      <circle cx="638" cy="17" r="4" fill="#193740"/>
+      <circle cx="667" cy="124" r="3" fill="#193740"/>
+      <circle cx="693" cy="58" r="6" fill="#88e5cd"/>
+      <circle cx="742" cy="25" r="5" fill="#88e5cd"/>
+      <circle cx="779" cy="78" r="8" fill="#88e5cd"/>
+      <circle cx="736" cy="108" r="5" fill="#88e5cd"/>
+      <circle cx="826" cy="133" r="4" fill="#193740"/>
+      <circle cx="849" cy="37" r="6" fill="#88e5cd"/>
+      <circle cx="885" cy="92" r="5" fill="#88e5cd"/>
+      <circle cx="928" cy="16" r="4" fill="#193740"/>
+      <circle cx="957" cy="85" r="4" fill="#193740"/>
+      <circle cx="985" cy="40" r="4" fill="#193740"/>
+      <circle cx="714" cy="-24" r="4" fill="#193740"/>
+      <circle cx="800" cy="-15" r="4" fill="#193740"/>
+      <circle cx="888" cy="164" r="4" fill="#193740"/>
+      <circle cx="592" cy="158" r="4" fill="#193740"/>
+      <circle cx="520" cy="76" r="2" fill="#193740"/>
+      <circle cx="779" cy="78" r="21"/>
+      <circle cx="779" cy="78" r="33" opacity=".38"/>
+      <circle cx="779" cy="78" r="48" opacity=".16"/>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="959" height="137" rx="15.5" fill="none" stroke="#d8e8fa" stroke-opacity=".14"/>
 </svg>
