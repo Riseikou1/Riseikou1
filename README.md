@@ -1,49 +1,49 @@
-![Temuujin Gerelt-Och — Language models and information retrieval](assets/profile/header.svg)
+# Temuujin Gerelt-Och
 
-**[Portfolio](https://temuujn.tech/)** &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/temuujin-gerelt-och/) &nbsp;·&nbsp; [Email](mailto:temka4705@gmail.com)
+I’m from Mongolia and study software engineering at **Kookmin University** in Seoul. I train language models and build retrieval systems. My research interests include multimodal learning and world models.
 
-I'm Temuujin, a Software Engineering student from Mongolia studying at **Kookmin University** in Seoul. I train language models and build tools that help researchers check claims against published papers.
+[Portfolio](https://temuujn.tech/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/temuujin-gerelt-och/) &nbsp;·&nbsp; [Email](mailto:temka4705@gmail.com)
 
-I'm open to **AI/ML internships and research collaborations**. I'm especially interested in multimodal models and world models.
+## Selected projects
 
-## Selected work
+### Research GAP
 
-[![Research GAP — Literature search](assets/profile/research-gap.svg)](https://research-gap.site/)
+I built Research GAP to find papers that challenge a proposed research gap. It searches OpenAlex, ranks passages with embeddings, and checks each quotation against the original paper.
 
-**Has someone already answered your research question?** I built Research GAP to search OpenAlex for papers that might challenge a proposed gap. It ranks passages using embeddings and checks each quotation against its source.
+[Demo](https://research-gap.site/) &nbsp;·&nbsp; [Case study](https://temuujn.tech/work/research-gap)
 
-[Try Research GAP](https://research-gap.site/) &nbsp;·&nbsp; [Case study](https://temuujn.tech/work/research-gap)
+### Jarvisn’t
 
-[![Jarvisn’t — Language model training](assets/profile/jarvisnt.svg)](https://jarvisnt.vercel.app/)
+A 24-layer language model based on Andrej Karpathy’s [nanochat](https://github.com/karpathy/nanochat). I pretrained it on four NVIDIA H100s, fine-tuned it for conversation, and deployed it on RunPod.
 
-I adapted Andrej Karpathy’s [nanochat](https://github.com/karpathy/nanochat) to train a **24-layer Transformer on four NVIDIA H100 GPUs**. I trained the tokenizer, pretrained the model in PyTorch, and fine-tuned it for conversation. A RunPod worker serves the model through a Next.js chat interface.
+[Demo](https://jarvisnt.vercel.app/) &nbsp;·&nbsp; [Code](https://github.com/Riseikou1/Jarvisn-t) &nbsp;·&nbsp; [Case study](https://temuujn.tech/work/jarvisnt)
 
-[Try the chat](https://jarvisnt.vercel.app/) &nbsp;·&nbsp; [Code](https://github.com/Riseikou1/Jarvisn-t) &nbsp;·&nbsp; [Case study](https://temuujn.tech/work/jarvisnt)
+### Deal Detection
 
-[![Portfolio Design Concept — Interface design](assets/profile/design-portfolio.svg)](https://github.com/Riseikou1/design_portfolio)
+Deal Detection searches US retailers and flags listings below the median price of comparable offers. It matches products by model, variant, quantity, and condition.
 
-I designed a **portfolio template for researchers** in React and TypeScript. Each project page walks through the question, approach, and results. The design pairs ink-wash illustrations with light and dark themes and respects reduced-motion preferences.
+[Demo](https://dealfinder-nu.vercel.app/) &nbsp;·&nbsp; [Code](https://github.com/Riseikou1/deal_finder) &nbsp;·&nbsp; [Pricing method](https://github.com/Riseikou1/deal_finder#where-the-listings-come-from)
 
-[Code](https://github.com/Riseikou1/design_portfolio) &nbsp;·&nbsp; [Adapt the design](https://github.com/Riseikou1/design_portfolio#adapt-the-design)
+### Portfolio Design
 
-## Technical focus
+A React and TypeScript template for research portfolios. I designed the index for quick scanning and gave each project a separate page for its research question, methods, and results.
 
-- **Model training** · PyTorch, Hugging Face, distributed training, supervised fine-tuning, LoRA and QLoRA
-- **Inference and evaluation** · 4-bit quantization, inference optimization, experiment tracking, failure analysis
-- **Search and deployment** · Embeddings, retrieval-augmented generation, FastAPI, PostgreSQL, Docker
+[Code](https://github.com/Riseikou1/design_portfolio) &nbsp;·&nbsp; [Customization guide](https://github.com/Riseikou1/design_portfolio#adapt-the-design)
 
 <details>
-<summary><strong>More projects and experiments</strong></summary>
+<summary>Technical background and other projects</summary>
 
-- [AirDraw](https://github.com/Riseikou1/Hand_Tracking_Canvas) — Draw with your index finger using a webcam.
-- [minbpe](https://github.com/Riseikou1/minbpe) — Experiments with byte-pair encoding and tokenization.
-- [Machine learning](https://github.com/Riseikou1/Machine_Learning) — Classical methods, neural networks, and model evaluation.
-- [Problem solving](https://github.com/Riseikou1/neetcode-submissions) — Data structures and algorithms.
-- [Personal website](https://github.com/Riseikou1/portfolio) — Source code for [temuujn.tech](https://temuujn.tech/).
+**Training and inference**<br>
+PyTorch, distributed training, supervised fine-tuning, LoRA, QLoRA, 4-bit quantization
+
+**Retrieval and deployment**<br>
+Embeddings, semantic search, FastAPI, PostgreSQL, Docker, Next.js
+
+**Other repositories**<br>
+[AirDraw](https://github.com/Riseikou1/Hand_Tracking_Canvas) · [Tokenization](https://github.com/Riseikou1/minbpe) · [Machine learning](https://github.com/Riseikou1/Machine_Learning) · [Algorithms](https://github.com/Riseikou1/neetcode-submissions) · [Personal website](https://github.com/Riseikou1/portfolio)
 
 </details>
 
 ---
 
-**[temka4705@gmail.com](mailto:temka4705@gmail.com)**<br>
-Seoul, South Korea · Mongolian, Korean, English
+Open to **AI/ML internships and research collaborations**. [temka4705@gmail.com](mailto:temka4705@gmail.com)
