@@ -1,45 +1,62 @@
-# Temuujin Gerelt-Och
+[![Temuujin Gerelt-Och · Language models and retrieval. The curve plots two rotary embedding frequencies from Jarvisn’t.](assets/profile/rotary.svg)](https://github.com/Riseikou1/Jarvisn-t/blob/main/jarvisnt/gpt.py)
 
-I’m from Mongolia and study software engineering at **Kookmin University** in Seoul. I train language models and build retrieval systems. My research interests include multimodal learning and world models.
+I train language models and build tools for exploring scientific literature. I’m from Mongolia and study software engineering at **Kookmin University** in Seoul. My research interests include multimodal learning and world models.
 
-[Portfolio](https://temuujn.tech/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/temuujin-gerelt-och/) &nbsp;·&nbsp; [Email](mailto:temka4705@gmail.com)
+**[Portfolio](https://temuujn.tech/)** &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/temuujin-gerelt-och/) &nbsp; · &nbsp; [Email](mailto:temka4705@gmail.com)
 
 ## Selected projects
 
-### Research GAP
-
-I built Research GAP to find papers that challenge a proposed research gap. It searches OpenAlex, ranks passages with embeddings, and checks each quotation against the original paper.
-
-[Demo](https://research-gap.site/) &nbsp;·&nbsp; [Case study](https://temuujn.tech/work/research-gap)
-
-### Jarvisn’t
-
-A 24-layer language model based on Andrej Karpathy’s [nanochat](https://github.com/karpathy/nanochat). I pretrained it on four NVIDIA H100s, fine-tuned it for conversation, and deployed it on RunPod.
-
-[Demo](https://jarvisnt.vercel.app/) &nbsp;·&nbsp; [Code](https://github.com/Riseikou1/Jarvisn-t) &nbsp;·&nbsp; [Case study](https://temuujn.tech/work/jarvisnt)
-
-### Deal Detection
-
-Deal Detection searches US retailers and flags listings below the median price of comparable offers. It matches products by model, variant, quantity, and condition.
-
-[Demo](https://dealfinder-nu.vercel.app/) &nbsp;·&nbsp; [Code](https://github.com/Riseikou1/deal_finder) &nbsp;·&nbsp; [Pricing method](https://github.com/Riseikou1/deal_finder#where-the-listings-come-from)
-
-### Portfolio Design
-
-A React and TypeScript template for research portfolios. I designed the index for quick scanning and gave each project a separate page for its research question, methods, and results.
-
-[Code](https://github.com/Riseikou1/design_portfolio) &nbsp;·&nbsp; [Customization guide](https://github.com/Riseikou1/design_portfolio#adapt-the-design)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>Research GAP</strong></p>
+      <p align="center"><a href="https://research-gap.site/"><img width="100%" src="assets/profile/research-gap-evidence.webp" alt="Research GAP highlights a gap in clinical validation for multilingual question answering."></a></p>
+      <p>Checks a proposed research gap against passages from published papers.</p>
+      <a href="https://research-gap.site/">Demo</a> · <a href="https://temuujn.tech/work/research-gap">Case study</a>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>Jarvisn’t</strong></p>
+      <p align="center"><a href="https://jarvisnt.vercel.app/"><img width="91%" src="assets/profile/jarvisnt.webp" alt="Jarvisn’t chat interface with a prompt box and a model status notice."></a></p>
+      <p>I trained a 24-layer Transformer on four H100s and fine-tuned it for chat.</p>
+      <a href="https://jarvisnt.vercel.app/">Demo</a> · <a href="https://github.com/Riseikou1/Jarvisn-t">Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>Deal Detection</strong></p>
+      <p align="center"><a href="https://dealfinder-nu.vercel.app/"><img width="100%" src="assets/profile/deal-finder.webp" alt="Deal Finder homepage showing a headphone search with a budget of $150."></a></p>
+      <p>Flags prices below the median for the same product and condition.</p>
+      <a href="https://dealfinder-nu.vercel.app/">Demo</a> · <a href="https://github.com/Riseikou1/deal_finder">Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>Portfolio Design</strong></p>
+      <p align="center"><a href="https://designportfolio-six-zeta.vercel.app/"><img width="95%" src="assets/profile/portfolio-template.webp" alt="Portfolio Design in dark mode with an ink landscape and a red sun."></a></p>
+      <p>An open-source React and TypeScript template for research portfolios.</p>
+      <a href="https://designportfolio-six-zeta.vercel.app/">Demo</a> · <a href="https://github.com/Riseikou1/design_portfolio">Code</a>
+    </td>
+  </tr>
+</table>
 
 <details>
-<summary>Technical background and other projects</summary>
+<summary><strong>The math behind the header</strong></summary>
 
-**Training and inference**<br>
-PyTorch, distributed training, supervised fine-tuning, LoRA, QLoRA, 4-bit quantization
+I used the [rotary embedding formula in Jarvisn’t](https://github.com/Riseikou1/Jarvisn-t/blob/main/jarvisnt/gpt.py) to draw a point for each of 2,048 token positions. Two angles place each point on a torus. One moves around the ring and the other around its tube. Connecting the points in order traces the curve.
 
-**Retrieval and deployment**<br>
-Embeddings, semantic search, FastAPI, PostgreSQL, Docker, Next.js
+For position `p`, the angle for frequency pair `k` is `p × 100000^(−2k/128)` radians. I used `k = 13` around the ring and `k = 8` around the tube.
 
-**Other repositories**<br>
+</details>
+
+<details>
+<summary><strong>Technical background and more projects</strong></summary>
+
+**Case studies** · [Research GAP](https://temuujn.tech/work/research-gap) · [Jarvisn’t](https://temuujn.tech/work/jarvisnt)
+
+**Jarvisn’t** · I adapted [Andrej Karpathy’s nanochat](https://github.com/karpathy/nanochat), trained the model in PyTorch, and deployed it on RunPod.
+
+**Training and inference** · PyTorch, distributed training, supervised fine-tuning, LoRA, QLoRA, 4-bit quantization
+
+**Retrieval and deployment** · Embeddings, semantic search, FastAPI, PostgreSQL, Docker, Next.js
+
 [AirDraw](https://github.com/Riseikou1/Hand_Tracking_Canvas) · [Tokenization](https://github.com/Riseikou1/minbpe) · [Machine learning](https://github.com/Riseikou1/Machine_Learning) · [Algorithms](https://github.com/Riseikou1/neetcode-submissions) · [Personal website](https://github.com/Riseikou1/portfolio)
 
 </details>
